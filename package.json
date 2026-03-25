@@ -1,0 +1,24 @@
+{
+  "name": "practice-character-checker-alekhya-kotta",
+  "version": "1.0.0",
+  "description": "",
+  "main": "character-checker.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alekhyakotta42/practice-character-checker-Alekhya-kotta.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/alekhyakotta42/practice-character-checker-Alekhya-kotta/issues"
+  },
+  "homepage": "https://github.com/alekhyakotta42/practice-character-checker-Alekhya-kotta#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
